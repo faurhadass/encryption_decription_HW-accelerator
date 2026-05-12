@@ -44,18 +44,6 @@ Both FSMs use `delta = 0x9e3779b9` (the TEA constant) and share the key
 registers, so encryption and decryption can run alternately without
 reloading the key.
 
-## Results
-
-Performance measured using on-chip cycle and instruction counters,
-averaged over three runs:
-
-| Operation   | Software (cycles) | Hardware (cycles) | Speedup |
-|-------------|-------------------|-------------------|---------|
-| Encryption  | ~4,906            | ~508              | **~9.7×** |
-| Decryption  | ~4,809            | ~506              | **~9.5×** |
-
-Instruction count drops from ~1,436 to ~194 per encryption (~7.4× reduction).
-
 ## Repository Contents
 
 ### Verification (SystemVerilog testbenches)
